@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-28T03:33:03.841Z",
+  "syncedAt": "2026-11-29T03:33:46.011Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
   "repos": {
     "navikt/mock-oauth2-server": {
-      "stars": 445,
+      "stars": 444,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "pushedAt": "2026-11-26T12:40:55Z",
@@ -15,7 +15,7 @@
       "stars": 186,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-11-27T17:56:44Z",
+      "pushedAt": "2026-11-28T18:22:03Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -29,14 +29,14 @@
       "stars": 6,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-11-27T06:16:27Z",
+      "pushedAt": "2026-11-28T23:10:46Z",
       "isArchived": false
     },
     "navikt/cplt": {
       "stars": 154,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-11-26T23:20:44Z",
+      "pushedAt": "2026-11-28T22:02:05Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -92,7 +92,7 @@
       "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-26T21:27:38Z",
+      "pushedAt": "2026-11-28T22:07:41Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3192,
-    "commitsLast7Days": 6918,
-    "prsLast30Days": 22807,
-    "npmDownloadsLastMonth": 185584,
-    "fnrDownloadsLastMonth": 77745
+    "commitsLast7Days": 6959,
+    "prsLast30Days": 21764,
+    "npmDownloadsLastMonth": 189498,
+    "fnrDownloadsLastMonth": 79675
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-11-28T03:23:50Z",
+      "pushedAt": "2026-11-29T03:25:09Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "ao-ki-transkribering",
-      "url": "https://github.com/navikt/ao-ki-transkribering",
-      "pushedAt": "2026-11-28T02:06:39Z",
-      "language": "Python",
-      "languageColor": "#3572a5"
-    },
-    {
-      "name": "crm-ips",
-      "url": "https://github.com/navikt/crm-ips",
-      "pushedAt": "2026-11-28T01:30:45Z",
-      "language": "Apex",
-      "languageColor": null
-    },
-    {
-      "name": "tiltakspenger-saksbehandling-api",
-      "url": "https://github.com/navikt/tiltakspenger-saksbehandling-api",
-      "pushedAt": "2026-11-28T00:48:41Z",
+      "name": "dp-behov-soknad-pdf",
+      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
+      "pushedAt": "2026-11-29T00:13:13Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "navansatt",
       "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-11-28T00:10:35Z",
+      "pushedAt": "2026-11-29T00:12:25Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "crm-arbeidsforhold",
-      "url": "https://github.com/navikt/crm-arbeidsforhold",
-      "pushedAt": "2026-11-28T00:04:52Z",
-      "language": "Apex",
-      "languageColor": null
+      "name": "helse-sas-meta",
+      "url": "https://github.com/navikt/helse-sas-meta",
+      "pushedAt": "2026-11-28T23:11:46Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "helse-spleis-testdata",
+      "url": "https://github.com/navikt/helse-spleis-testdata",
+      "pushedAt": "2026-11-28T23:10:50Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "helse-spinnvill",
+      "url": "https://github.com/navikt/helse-spinnvill",
+      "pushedAt": "2026-11-28T23:10:50Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     }
   ],
   "languages": {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-11-29",
-        "count": 118
-      },
       {
         "date": "2025-11-30",
         "count": 58
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-11-27",
-        "count": 939
+        "count": 942
+      },
+      {
+        "date": "2026-11-28",
+        "count": 147
       }
     ]
   }
