@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T03:37:10.653Z",
+  "syncedAt": "2026-12-01T03:43:31.450Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -8,35 +8,35 @@
       "stars": 444,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-11-26T12:40:55Z",
+      "pushedAt": "2026-11-30T09:32:49Z",
       "isArchived": false
     },
     "navikt/aksel": {
-      "stars": 186,
+      "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-11-28T18:22:03Z",
+      "pushedAt": "2026-11-30T15:29:19Z",
       "isArchived": false
     },
     "nais/naiserator": {
       "stars": 50,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-26T11:29:25Z",
+      "pushedAt": "2026-11-30T03:42:51Z",
       "isArchived": false
     },
     "navikt/helse-spleis": {
       "stars": 6,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-11-29T12:10:09Z",
+      "pushedAt": "2026-11-30T21:20:58Z",
       "isArchived": false
     },
     "navikt/cplt": {
       "stars": 153,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-11-29T08:25:49Z",
+      "pushedAt": "2026-11-30T06:21:30Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -50,14 +50,14 @@
       "stars": 27,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-27T13:22:43Z",
+      "pushedAt": "2026-11-30T09:00:34Z",
       "isArchived": false
     },
     "navikt/rapids-and-rivers": {
       "stars": 25,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-11-23T14:43:55Z",
+      "pushedAt": "2026-11-30T14:43:44Z",
       "isArchived": false
     },
     "navikt/nav-faker": {
@@ -71,14 +71,14 @@
       "stars": 11,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-11-23T08:06:31Z",
+      "pushedAt": "2026-11-30T10:39:43Z",
       "isArchived": false
     },
     "nais/device": {
       "stars": 18,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-17T10:01:16Z",
+      "pushedAt": "2026-11-30T23:46:13Z",
       "isArchived": false
     },
     "navikt/spraksjekk": {
@@ -92,7 +92,7 @@
       "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-29T09:58:19Z",
+      "pushedAt": "2026-11-30T05:46:56Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -113,7 +113,7 @@
       "stars": 11,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-26T13:18:45Z",
+      "pushedAt": "2026-11-30T08:23:19Z",
       "isArchived": false
     },
     "navikt/DSF": {
@@ -121,20 +121,20 @@
       "language": "COBOL",
       "languageColor": null,
       "pushedAt": "2020-10-05T21:29:41Z",
-      "isArchived": false
+      "isArchived": true
     },
     "navikt/ghep": {
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-24T10:10:14Z",
+      "pushedAt": "2026-11-30T07:45:48Z",
       "isArchived": false
     },
     "nais/unleasherator": {
       "stars": 13,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-23T08:12:45Z",
+      "pushedAt": "2026-11-30T08:12:43Z",
       "isArchived": false
     },
     "nais/kafkarator": {
@@ -148,57 +148,57 @@
       "stars": 1,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-23T17:43:09Z",
+      "pushedAt": "2026-11-30T17:43:18Z",
       "isArchived": false
     }
   },
   "stats": {
-    "publicRepos": 3193,
-    "commitsLast7Days": 6925,
-    "prsLast30Days": 21132,
-    "npmDownloadsLastMonth": 185758,
-    "fnrDownloadsLastMonth": 79700
+    "publicRepos": 3194,
+    "commitsLast7Days": 6784,
+    "prsLast30Days": 22349,
+    "npmDownloadsLastMonth": 183861,
+    "fnrDownloadsLastMonth": 76952
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-11-30T03:28:03Z",
+      "pushedAt": "2026-12-01T03:34:31Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "helse-sparkelapper",
-      "url": "https://github.com/navikt/helse-sparkelapper",
-      "pushedAt": "2026-11-30T02:31:32Z",
+      "name": "helse-spedisjon",
+      "url": "https://github.com/navikt/helse-spedisjon",
+      "pushedAt": "2026-12-01T02:39:11Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "crm-ips",
-      "url": "https://github.com/navikt/crm-ips",
-      "pushedAt": "2026-11-30T01:22:50Z",
-      "language": "Apex",
-      "languageColor": null
+      "name": "sif-brukerdialog",
+      "url": "https://github.com/navikt/sif-brukerdialog",
+      "pushedAt": "2026-12-01T01:27:28Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     },
     {
       "name": "helse-sporhund",
       "url": "https://github.com/navikt/helse-sporhund",
-      "pushedAt": "2026-11-30T01:00:21Z",
+      "pushedAt": "2026-12-01T01:02:23Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "mulighetsrommet",
-      "url": "https://github.com/navikt/mulighetsrommet",
-      "pushedAt": "2026-11-30T00:16:56Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "security-playbook",
+      "url": "https://github.com/navikt/security-playbook",
+      "pushedAt": "2026-12-01T00:05:38Z",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
     },
     {
-      "name": "dp-behov-soknad-pdf",
-      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
-      "pushedAt": "2026-11-30T00:13:10Z",
+      "name": "ufore-dokument-mottak",
+      "url": "https://github.com/navikt/ufore-dokument-mottak",
+      "pushedAt": "2026-11-30T23:48:28Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
@@ -213,7 +213,7 @@
       },
       {
         "name": "TypeScript",
-        "count": 335,
+        "count": 334,
         "color": "#3178c6"
       },
       {
@@ -223,12 +223,12 @@
       },
       {
         "name": "Python",
-        "count": 88,
+        "count": 89,
         "color": "#3572a5"
       },
       {
         "name": "JavaScript",
-        "count": 63,
+        "count": 64,
         "color": "#f1e05a"
       },
       {
@@ -243,7 +243,7 @@
       },
       {
         "name": "Annet",
-        "count": 360,
+        "count": 359,
         "color": null
       }
     ]
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-01",
-        "count": 739
-      },
       {
         "date": "2025-12-02",
         "count": 1248
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-11-29",
-        "count": 118
+        "count": 125
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1590
       }
     ]
   }
