@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T03:41:08.313Z",
+  "syncedAt": "2026-12-03T03:41:22.303Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,7 +15,7 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-01T21:05:29Z",
+      "pushedAt": "2026-12-02T15:06:23Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -29,14 +29,14 @@
       "stars": 6,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-01T15:25:28Z",
+      "pushedAt": "2026-12-02T14:05:02Z",
       "isArchived": false
     },
     "navikt/cplt": {
-      "stars": 153,
+      "stars": 154,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-11-30T06:21:30Z",
+      "pushedAt": "2026-12-02T21:05:52Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -78,7 +78,7 @@
       "stars": 18,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-01T13:10:51Z",
+      "pushedAt": "2026-12-02T09:38:52Z",
       "isArchived": false
     },
     "navikt/spraksjekk": {
@@ -92,7 +92,7 @@
       "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-30T05:46:56Z",
+      "pushedAt": "2026-12-02T21:37:20Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -127,7 +127,7 @@
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-30T07:45:48Z",
+      "pushedAt": "2026-12-02T11:33:39Z",
       "isArchived": false
     },
     "nais/unleasherator": {
@@ -153,62 +153,62 @@
     }
   },
   "stats": {
-    "publicRepos": 3196,
-    "commitsLast7Days": 6709,
-    "prsLast30Days": 23124,
-    "npmDownloadsLastMonth": 193747,
-    "fnrDownloadsLastMonth": 79274
+    "publicRepos": 3197,
+    "commitsLast7Days": 6854,
+    "prsLast30Days": 22747,
+    "npmDownloadsLastMonth": 201315,
+    "fnrDownloadsLastMonth": 84597
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-02T03:32:11Z",
+      "pushedAt": "2026-12-03T03:32:13Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "helse-spedisjon",
-      "url": "https://github.com/navikt/helse-spedisjon",
-      "pushedAt": "2026-12-02T02:38:02Z",
+      "name": "entra-proxy",
+      "url": "https://github.com/navikt/entra-proxy",
+      "pushedAt": "2026-12-03T02:45:20Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "helse-sparkelapper",
-      "url": "https://github.com/navikt/helse-sparkelapper",
-      "pushedAt": "2026-12-02T02:29:15Z",
+      "name": "dp-behov-soknad-pdf",
+      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
+      "pushedAt": "2026-12-03T02:23:02Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "helse-sporhund",
-      "url": "https://github.com/navikt/helse-sporhund",
-      "pushedAt": "2026-12-02T00:58:53Z",
+      "name": "sparkiv-subsumsjon",
+      "url": "https://github.com/navikt/sparkiv-subsumsjon",
+      "pushedAt": "2026-12-03T02:22:26Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "dp-saksbehandling-frontend",
-      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
-      "pushedAt": "2026-12-02T00:13:44Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "helse-spredning",
+      "url": "https://github.com/navikt/helse-spredning",
+      "pushedAt": "2026-12-03T02:16:54Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     },
     {
-      "name": "navansatt",
-      "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-02T00:12:41Z",
+      "name": "helse-spre",
+      "url": "https://github.com/navikt/helse-spre",
+      "pushedAt": "2026-12-03T01:55:44Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
   ],
   "languages": {
-    "totalRepos": 1761,
+    "totalRepos": 1763,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 678,
+        "count": 679,
         "color": "#a97bff"
       },
       {
@@ -233,7 +233,7 @@
       },
       {
         "name": "Shell",
-        "count": 47,
+        "count": 48,
         "color": "#89e051"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-03",
-        "count": 821
-      },
       {
         "date": "2025-12-04",
         "count": 1059
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-01",
-        "count": 1126
+        "count": 1172
+      },
+      {
+        "date": "2026-12-02",
+        "count": 1329
       }
     ]
   }
