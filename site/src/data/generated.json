@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T03:33:01.336Z",
+  "syncedAt": "2026-12-06T03:33:23.036Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,7 +15,7 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-04T17:46:43Z",
+      "pushedAt": "2026-12-05T23:23:51Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -92,7 +92,7 @@
       "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-04T21:56:52Z",
+      "pushedAt": "2026-12-05T19:59:54Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3202,
-    "commitsLast7Days": 6810,
-    "prsLast30Days": 22806,
-    "npmDownloadsLastMonth": 203293,
-    "fnrDownloadsLastMonth": 88609
+    "commitsLast7Days": 6802,
+    "prsLast30Days": 22135,
+    "npmDownloadsLastMonth": 206412,
+    "fnrDownloadsLastMonth": 90367
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-05T03:24:36Z",
+      "pushedAt": "2026-12-06T03:25:54Z",
       "language": null,
+      "languageColor": null
+    },
+    {
+      "name": "crm-arbeidsforhold",
+      "url": "https://github.com/navikt/crm-arbeidsforhold",
+      "pushedAt": "2026-12-06T00:21:36Z",
+      "language": "Apex",
       "languageColor": null
     },
     {
       "name": "dp-behov-soknad-pdf",
       "url": "https://github.com/navikt/dp-behov-soknad-pdf",
-      "pushedAt": "2026-12-05T00:14:14Z",
+      "pushedAt": "2026-12-06T00:14:27Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "dp-saksbehandling-frontend",
       "url": "https://github.com/navikt/dp-saksbehandling-frontend",
-      "pushedAt": "2026-12-05T00:10:59Z",
+      "pushedAt": "2026-12-06T00:12:09Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     },
     {
       "name": "navansatt",
       "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-05T00:10:38Z",
+      "pushedAt": "2026-12-06T00:12:00Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "ufore-dokument-mottak",
-      "url": "https://github.com/navikt/ufore-dokument-mottak",
-      "pushedAt": "2026-12-04T23:46:02Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "familie-ks-sak",
-      "url": "https://github.com/navikt/familie-ks-sak",
-      "pushedAt": "2026-12-04T22:54:01Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "vaktor-frontend",
+      "url": "https://github.com/navikt/vaktor-frontend",
+      "pushedAt": "2026-12-05T23:06:27Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     }
   ],
   "languages": {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-06",
-        "count": 53
-      },
       {
         "date": "2025-12-07",
         "count": 45
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-04",
-        "count": 1051
+        "count": 1054
+      },
+      {
+        "date": "2026-12-05",
+        "count": 132
       }
     ]
   }
