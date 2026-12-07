@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-06T03:33:23.036Z",
+  "syncedAt": "2026-12-07T03:36:39.094Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
   "repos": {
     "navikt/mock-oauth2-server": {
-      "stars": 445,
+      "stars": 446,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "pushedAt": "2026-11-30T09:32:49Z",
@@ -15,7 +15,7 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-05T23:23:51Z",
+      "pushedAt": "2026-12-06T18:33:47Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -36,7 +36,7 @@
       "stars": 154,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-04T21:29:09Z",
+      "pushedAt": "2026-12-06T22:40:32Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -92,7 +92,7 @@
       "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-05T19:59:54Z",
+      "pushedAt": "2026-12-07T00:48:33Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3202,
-    "commitsLast7Days": 6802,
-    "prsLast30Days": 22135,
-    "npmDownloadsLastMonth": 206412,
-    "fnrDownloadsLastMonth": 90367
+    "commitsLast7Days": 6776,
+    "prsLast30Days": 21723,
+    "npmDownloadsLastMonth": 206221,
+    "fnrDownloadsLastMonth": 89830
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-06T03:25:54Z",
+      "pushedAt": "2026-12-07T03:28:35Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "crm-arbeidsforhold",
-      "url": "https://github.com/navikt/crm-arbeidsforhold",
-      "pushedAt": "2026-12-06T00:21:36Z",
-      "language": "Apex",
-      "languageColor": null
-    },
-    {
-      "name": "dp-behov-soknad-pdf",
-      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
-      "pushedAt": "2026-12-06T00:14:27Z",
+      "name": "helse-sparkelapper",
+      "url": "https://github.com/navikt/helse-sparkelapper",
+      "pushedAt": "2026-12-07T02:31:10Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "dp-saksbehandling-frontend",
-      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
-      "pushedAt": "2026-12-06T00:12:09Z",
+      "name": "syfo-oppfolgingsplan-frontend",
+      "url": "https://github.com/navikt/syfo-oppfolgingsplan-frontend",
+      "pushedAt": "2026-12-07T01:48:43Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     },
     {
-      "name": "navansatt",
-      "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-06T00:12:00Z",
+      "name": "bro-frontend",
+      "url": "https://github.com/navikt/bro-frontend",
+      "pushedAt": "2026-12-07T01:44:43Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "sykepengedager-informasjon",
+      "url": "https://github.com/navikt/sykepengedager-informasjon",
+      "pushedAt": "2026-12-07T01:34:08Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "vaktor-frontend",
-      "url": "https://github.com/navikt/vaktor-frontend",
-      "pushedAt": "2026-12-05T23:06:27Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "syfomotebehov",
+      "url": "https://github.com/navikt/syfomotebehov",
+      "pushedAt": "2026-12-07T01:34:02Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     }
   ],
   "languages": {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 45
-      },
       {
         "date": "2025-12-08",
         "count": 1061
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-05",
-        "count": 132
+        "count": 133
+      },
+      {
+        "date": "2026-12-06",
+        "count": 104
       }
     ]
   }
