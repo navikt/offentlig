@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-12-09T03:40:26.143Z",
+  "syncedAt": "2026-12-10T03:40:46.081Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
   "repos": {
     "navikt/mock-oauth2-server": {
-      "stars": 447,
+      "stars": 448,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-08T12:41:33Z",
+      "pushedAt": "2026-12-09T20:38:29Z",
       "isArchived": false
     },
     "navikt/aksel": {
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-08T17:14:17Z",
+      "pushedAt": "2026-12-09T15:02:50Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -26,17 +26,17 @@
       "isArchived": false
     },
     "navikt/helse-spleis": {
-      "stars": 6,
+      "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-08T16:24:16Z",
+      "pushedAt": "2026-12-09T14:10:22Z",
       "isArchived": false
     },
     "navikt/cplt": {
       "stars": 154,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-08T15:31:00Z",
+      "pushedAt": "2026-12-09T21:49:23Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -50,7 +50,7 @@
       "stars": 27,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-07T08:03:12Z",
+      "pushedAt": "2026-12-09T14:28:11Z",
       "isArchived": false
     },
     "navikt/rapids-and-rivers": {
@@ -78,7 +78,7 @@
       "stars": 18,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-07T06:29:20Z",
+      "pushedAt": "2026-12-09T13:07:39Z",
       "isArchived": false
     },
     "navikt/spraksjekk": {
@@ -92,14 +92,14 @@
       "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-08T22:24:49Z",
+      "pushedAt": "2026-12-10T01:29:33Z",
       "isArchived": false
     },
     "navikt/token-support": {
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-07T14:47:51Z",
+      "pushedAt": "2026-12-09T14:47:33Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -127,7 +127,7 @@
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-08T10:44:53Z",
+      "pushedAt": "2026-12-09T12:29:48Z",
       "isArchived": false
     },
     "nais/unleasherator": {
@@ -153,58 +153,58 @@
     }
   },
   "stats": {
-    "publicRepos": 3205,
-    "commitsLast7Days": 6777,
-    "prsLast30Days": 23753,
-    "npmDownloadsLastMonth": 211893,
-    "fnrDownloadsLastMonth": 95995
+    "publicRepos": 3204,
+    "commitsLast7Days": 6332,
+    "prsLast30Days": 23165,
+    "npmDownloadsLastMonth": 217912,
+    "fnrDownloadsLastMonth": 101500
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-09T03:32:18Z",
+      "pushedAt": "2026-12-10T03:32:13Z",
       "language": null,
       "languageColor": null
     },
     {
       "name": "helse-spedisjon",
       "url": "https://github.com/navikt/helse-spedisjon",
-      "pushedAt": "2026-12-09T02:35:59Z",
+      "pushedAt": "2026-12-10T02:36:51Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "helse-sparkelapper",
       "url": "https://github.com/navikt/helse-sparkelapper",
-      "pushedAt": "2026-12-09T02:29:09Z",
+      "pushedAt": "2026-12-10T02:29:27Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "oppfolgingsplan-lps-demo",
-      "url": "https://github.com/navikt/oppfolgingsplan-lps-demo",
-      "pushedAt": "2026-12-09T01:15:48Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "copilot",
+      "url": "https://github.com/navikt/copilot",
+      "pushedAt": "2026-12-10T01:29:33Z",
+      "language": "Go",
+      "languageColor": "#00add8"
+    },
+    {
+      "name": "helse-sporhund",
+      "url": "https://github.com/navikt/helse-sporhund",
+      "pushedAt": "2026-12-10T00:57:37Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     },
     {
       "name": "toi-rapids-and-rivers",
       "url": "https://github.com/navikt/toi-rapids-and-rivers",
-      "pushedAt": "2026-12-09T00:43:06Z",
+      "pushedAt": "2026-12-10T00:50:25Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
-    },
-    {
-      "name": "melosys-muninn",
-      "url": "https://github.com/navikt/melosys-muninn",
-      "pushedAt": "2026-12-09T00:18:52Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
     }
   ],
   "languages": {
-    "totalRepos": 1770,
+    "totalRepos": 1772,
     "entries": [
       {
         "name": "Kotlin",
@@ -213,7 +213,7 @@
       },
       {
         "name": "TypeScript",
-        "count": 337,
+        "count": 340,
         "color": "#3178c6"
       },
       {
@@ -223,7 +223,7 @@
       },
       {
         "name": "Python",
-        "count": 88,
+        "count": 86,
         "color": "#3572a5"
       },
       {
@@ -233,7 +233,7 @@
       },
       {
         "name": "Shell",
-        "count": 48,
+        "count": 49,
         "color": "#89e051"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-10",
-        "count": 817
-      },
       {
         "date": "2025-12-11",
         "count": 974
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-08",
-        "count": 1208
+        "count": 1260
+      },
+      {
+        "date": "2026-12-09",
+        "count": 889
       }
     ]
   }
