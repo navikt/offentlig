@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T03:39:55.506Z",
+  "syncedAt": "2026-12-12T03:38:15.849Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,7 +15,7 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-10T11:21:08Z",
+      "pushedAt": "2026-12-11T20:18:36Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -29,7 +29,7 @@
       "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-10T09:55:35Z",
+      "pushedAt": "2026-12-11T06:13:24Z",
       "isArchived": false
     },
     "navikt/cplt": {
@@ -43,14 +43,14 @@
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-07T13:53:55Z",
+      "pushedAt": "2026-12-11T13:13:02Z",
       "isArchived": false
     },
     "nais/wonderwall": {
       "stars": 27,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-10T12:00:29Z",
+      "pushedAt": "2026-12-11T14:13:57Z",
       "isArchived": false
     },
     "navikt/rapids-and-rivers": {
@@ -89,10 +89,10 @@
       "isArchived": false
     },
     "navikt/copilot": {
-      "stars": 65,
+      "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-10T22:58:58Z",
+      "pushedAt": "2026-12-11T10:03:04Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -127,7 +127,7 @@
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-10T09:30:24Z",
+      "pushedAt": "2026-12-11T13:10:07Z",
       "isArchived": false
     },
     "nais/unleasherator": {
@@ -141,7 +141,7 @@
       "stars": 5,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-04T20:09:30Z",
+      "pushedAt": "2026-12-11T20:02:40Z",
       "isArchived": false
     },
     "nais/bqrator": {
@@ -154,61 +154,61 @@
   },
   "stats": {
     "publicRepos": 3204,
-    "commitsLast7Days": 6261,
-    "prsLast30Days": 23201,
-    "npmDownloadsLastMonth": 218190,
-    "fnrDownloadsLastMonth": 103687
+    "commitsLast7Days": 6187,
+    "prsLast30Days": 23024,
+    "npmDownloadsLastMonth": 218687,
+    "fnrDownloadsLastMonth": 104835
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-11T03:31:38Z",
+      "pushedAt": "2026-12-12T03:30:14Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "helse-spedisjon",
-      "url": "https://github.com/navikt/helse-spedisjon",
-      "pushedAt": "2026-12-11T02:35:49Z",
+      "name": "amt-deltakelser",
+      "url": "https://github.com/navikt/amt-deltakelser",
+      "pushedAt": "2026-12-12T02:47:13Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "helse-sparkelapper",
-      "url": "https://github.com/navikt/helse-sparkelapper",
-      "pushedAt": "2026-12-11T02:30:06Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "ao-ki-transkribering",
+      "url": "https://github.com/navikt/ao-ki-transkribering",
+      "pushedAt": "2026-12-12T00:35:05Z",
+      "language": "Python",
+      "languageColor": "#3572a5"
     },
     {
-      "name": "kafka-manager",
-      "url": "https://github.com/navikt/kafka-manager",
-      "pushedAt": "2026-12-11T02:02:27Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "syfo-oppfolgingsplan-backend",
-      "url": "https://github.com/navikt/syfo-oppfolgingsplan-backend",
-      "pushedAt": "2026-12-11T01:35:56Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "syfo-oppfolgingsplan-frontend",
-      "url": "https://github.com/navikt/syfo-oppfolgingsplan-frontend",
-      "pushedAt": "2026-12-11T01:28:26Z",
+      "name": "farskapsportal-ui",
+      "url": "https://github.com/navikt/farskapsportal-ui",
+      "pushedAt": "2026-12-12T00:30:55Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
+    },
+    {
+      "name": "bidrag-bidragskalkulator-ui",
+      "url": "https://github.com/navikt/bidrag-bidragskalkulator-ui",
+      "pushedAt": "2026-12-12T00:21:50Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "navansatt",
+      "url": "https://github.com/navikt/navansatt",
+      "pushedAt": "2026-12-12T00:12:24Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     }
   ],
   "languages": {
-    "totalRepos": 1771,
+    "totalRepos": 1770,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 680,
+        "count": 679,
         "color": "#a97bff"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-12",
-        "count": 978
-      },
       {
         "date": "2025-12-13",
         "count": 80
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-10",
-        "count": 979
+        "count": 1032
+      },
+      {
+        "date": "2026-12-11",
+        "count": 970
       }
     ]
   }
