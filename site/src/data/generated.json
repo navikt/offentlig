@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T03:38:15.849Z",
+  "syncedAt": "2026-12-13T03:40:45.663Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -33,7 +33,7 @@
       "isArchived": false
     },
     "navikt/cplt": {
-      "stars": 154,
+      "stars": 155,
       "language": "Rust",
       "languageColor": "#dea584",
       "pushedAt": "2026-12-10T08:30:02Z",
@@ -78,7 +78,7 @@
       "stars": 18,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-09T13:07:39Z",
+      "pushedAt": "2026-12-12T19:30:12Z",
       "isArchived": false
     },
     "navikt/spraksjekk": {
@@ -92,7 +92,7 @@
       "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-11T10:03:04Z",
+      "pushedAt": "2026-12-12T22:04:37Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -154,51 +154,51 @@
   },
   "stats": {
     "publicRepos": 3204,
-    "commitsLast7Days": 6187,
-    "prsLast30Days": 23024,
-    "npmDownloadsLastMonth": 218687,
-    "fnrDownloadsLastMonth": 104835
+    "commitsLast7Days": 6194,
+    "prsLast30Days": 22284,
+    "npmDownloadsLastMonth": 219021,
+    "fnrDownloadsLastMonth": 107143
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-12T03:30:14Z",
+      "pushedAt": "2026-12-13T03:34:02Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "amt-deltakelser",
-      "url": "https://github.com/navikt/amt-deltakelser",
-      "pushedAt": "2026-12-12T02:47:13Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "ao-ki-transkribering",
-      "url": "https://github.com/navikt/ao-ki-transkribering",
-      "pushedAt": "2026-12-12T00:35:05Z",
+      "name": "mlx-workspace",
+      "url": "https://github.com/navikt/mlx-workspace",
+      "pushedAt": "2026-12-13T02:48:13Z",
       "language": "Python",
       "languageColor": "#3572a5"
     },
     {
-      "name": "farskapsportal-ui",
-      "url": "https://github.com/navikt/farskapsportal-ui",
-      "pushedAt": "2026-12-12T00:30:55Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "dp-behov-soknad-pdf",
+      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
+      "pushedAt": "2026-12-13T00:16:08Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     },
     {
-      "name": "bidrag-bidragskalkulator-ui",
-      "url": "https://github.com/navikt/bidrag-bidragskalkulator-ui",
-      "pushedAt": "2026-12-12T00:21:50Z",
+      "name": "dp-saksbehandling-frontend",
+      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
+      "pushedAt": "2026-12-13T00:14:14Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     },
     {
       "name": "navansatt",
       "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-12T00:12:24Z",
+      "pushedAt": "2026-12-13T00:13:43Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "tiltakspenger-soknad-api",
+      "url": "https://github.com/navikt/tiltakspenger-soknad-api",
+      "pushedAt": "2026-12-13T00:04:08Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-13",
-        "count": 80
-      },
       {
         "date": "2025-12-14",
         "count": 47
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-11",
-        "count": 970
+        "count": 980
+      },
+      {
+        "date": "2026-12-12",
+        "count": 137
       }
     ]
   }
