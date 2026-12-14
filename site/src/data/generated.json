@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T03:40:45.663Z",
+  "syncedAt": "2026-12-14T03:42:14.791Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -22,14 +22,14 @@
       "stars": 50,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-10T13:49:36Z",
+      "pushedAt": "2026-12-14T03:42:05Z",
       "isArchived": false
     },
     "navikt/helse-spleis": {
       "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-11T06:13:24Z",
+      "pushedAt": "2026-12-13T18:00:08Z",
       "isArchived": false
     },
     "navikt/cplt": {
@@ -92,7 +92,7 @@
       "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-12T22:04:37Z",
+      "pushedAt": "2026-12-13T06:05:54Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -153,62 +153,62 @@
     }
   },
   "stats": {
-    "publicRepos": 3204,
-    "commitsLast7Days": 6194,
-    "prsLast30Days": 22284,
-    "npmDownloadsLastMonth": 219021,
-    "fnrDownloadsLastMonth": 107143
+    "publicRepos": 3205,
+    "commitsLast7Days": 6303,
+    "prsLast30Days": 21886,
+    "npmDownloadsLastMonth": 215310,
+    "fnrDownloadsLastMonth": 106174
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-13T03:34:02Z",
+      "pushedAt": "2026-12-14T03:34:19Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "mlx-workspace",
-      "url": "https://github.com/navikt/mlx-workspace",
-      "pushedAt": "2026-12-13T02:48:13Z",
-      "language": "Python",
-      "languageColor": "#3572a5"
-    },
-    {
-      "name": "dp-behov-soknad-pdf",
-      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
-      "pushedAt": "2026-12-13T00:16:08Z",
+      "name": "sp-spedisjon",
+      "url": "https://github.com/navikt/sp-spedisjon",
+      "pushedAt": "2026-12-14T02:37:15Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "dp-saksbehandling-frontend",
-      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
-      "pushedAt": "2026-12-13T00:14:14Z",
+      "name": "syfo-oppfolgingsplan-frontend",
+      "url": "https://github.com/navikt/syfo-oppfolgingsplan-frontend",
+      "pushedAt": "2026-12-14T02:30:50Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     },
     {
-      "name": "navansatt",
-      "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-13T00:13:43Z",
+      "name": "sp-sparkel",
+      "url": "https://github.com/navikt/sp-sparkel",
+      "pushedAt": "2026-12-14T02:29:00Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "tiltakspenger-soknad-api",
-      "url": "https://github.com/navikt/tiltakspenger-soknad-api",
-      "pushedAt": "2026-12-13T00:04:08Z",
+      "name": "sp-bakrommet",
+      "url": "https://github.com/navikt/sp-bakrommet",
+      "pushedAt": "2026-12-14T02:28:18Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
+    },
+    {
+      "name": "common-java-modules",
+      "url": "https://github.com/navikt/common-java-modules",
+      "pushedAt": "2026-12-14T02:13:44Z",
+      "language": "Java",
+      "languageColor": "#b07219"
     }
   ],
   "languages": {
-    "totalRepos": 1770,
+    "totalRepos": 1771,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 679,
+        "count": 680,
         "color": "#a97bff"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 47
-      },
       {
         "date": "2025-12-15",
         "count": 1011
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-12",
-        "count": 137
+        "count": 138
+      },
+      {
+        "date": "2026-12-13",
+        "count": 266
       }
     ]
   }
