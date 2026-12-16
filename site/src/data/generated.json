@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T03:40:11.498Z",
+  "syncedAt": "2026-12-16T03:32:46.404Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,28 +15,28 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-14T14:59:38Z",
+      "pushedAt": "2026-12-15T15:40:20Z",
       "isArchived": false
     },
     "nais/naiserator": {
       "stars": 51,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-14T14:22:05Z",
+      "pushedAt": "2026-12-15T09:16:31Z",
       "isArchived": false
     },
     "navikt/helse-spleis": {
       "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-14T14:01:30Z",
+      "pushedAt": "2026-12-15T09:43:09Z",
       "isArchived": false
     },
     "navikt/cplt": {
       "stars": 156,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-14T06:21:23Z",
+      "pushedAt": "2026-12-15T16:54:01Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -50,7 +50,7 @@
       "stars": 28,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-14T13:54:22Z",
+      "pushedAt": "2026-12-15T08:07:50Z",
       "isArchived": false
     },
     "navikt/rapids-and-rivers": {
@@ -92,14 +92,14 @@
       "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-14T11:11:15Z",
+      "pushedAt": "2026-12-15T15:58:50Z",
       "isArchived": false
     },
     "navikt/token-support": {
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-14T14:47:57Z",
+      "pushedAt": "2026-12-15T17:59:32Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -127,7 +127,7 @@
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-14T13:24:00Z",
+      "pushedAt": "2026-12-15T09:06:36Z",
       "isArchived": false
     },
     "nais/unleasherator": {
@@ -141,7 +141,7 @@
       "stars": 5,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-11T20:02:40Z",
+      "pushedAt": "2026-12-15T13:36:14Z",
       "isArchived": false
     },
     "nais/bqrator": {
@@ -153,62 +153,62 @@
     }
   },
   "stats": {
-    "publicRepos": 3204,
-    "commitsLast7Days": 6530,
-    "prsLast30Days": 23088,
-    "npmDownloadsLastMonth": 214419,
-    "fnrDownloadsLastMonth": 106241
+    "publicRepos": 3203,
+    "commitsLast7Days": 6347,
+    "prsLast30Days": 23753,
+    "npmDownloadsLastMonth": 222291,
+    "fnrDownloadsLastMonth": 113226
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-15T03:33:04Z",
+      "pushedAt": "2026-12-16T03:24:22Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "sp-spedisjon",
-      "url": "https://github.com/navikt/sp-spedisjon",
-      "pushedAt": "2026-12-15T02:35:51Z",
+      "name": "sp-sparkel",
+      "url": "https://github.com/navikt/sp-sparkel",
+      "pushedAt": "2026-12-16T02:28:10Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "sp-bakrommet",
       "url": "https://github.com/navikt/sp-bakrommet",
-      "pushedAt": "2026-12-15T02:27:29Z",
+      "pushedAt": "2026-12-16T02:27:09Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "sp-sparkel",
-      "url": "https://github.com/navikt/sp-sparkel",
-      "pushedAt": "2026-12-15T02:27:27Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "syfo-oppfolgingsplan-frontend",
+      "url": "https://github.com/navikt/syfo-oppfolgingsplan-frontend",
+      "pushedAt": "2026-12-16T01:20:04Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     },
     {
-      "name": "crm-workflows-base",
-      "url": "https://github.com/navikt/crm-workflows-base",
-      "pushedAt": "2026-12-15T02:26:45Z",
-      "language": null,
-      "languageColor": null
+      "name": "bro-frontend",
+      "url": "https://github.com/navikt/bro-frontend",
+      "pushedAt": "2026-12-16T01:17:36Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     },
     {
-      "name": "sykepengedager-informasjon",
-      "url": "https://github.com/navikt/sykepengedager-informasjon",
-      "pushedAt": "2026-12-15T01:38:14Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "oppfolgingsplan-lps-demo",
+      "url": "https://github.com/navikt/oppfolgingsplan-lps-demo",
+      "pushedAt": "2026-12-16T01:14:47Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     }
   ],
   "languages": {
-    "totalRepos": 1764,
+    "totalRepos": 1765,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 674,
+        "count": 676,
         "color": "#a97bff"
       },
       {
@@ -228,7 +228,7 @@
       },
       {
         "name": "JavaScript",
-        "count": 67,
+        "count": 66,
         "color": "#f1e05a"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-16",
-        "count": 1104
-      },
       {
         "date": "2025-12-17",
         "count": 965
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-14",
-        "count": 1621
+        "count": 1664
+      },
+      {
+        "date": "2026-12-15",
+        "count": 1133
       }
     ]
   }
