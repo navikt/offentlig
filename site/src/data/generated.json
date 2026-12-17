@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T03:32:46.404Z",
+  "syncedAt": "2026-12-17T03:32:30.542Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,7 +15,7 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-15T15:40:20Z",
+      "pushedAt": "2026-12-16T19:57:13Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -33,21 +33,21 @@
       "isArchived": false
     },
     "navikt/cplt": {
-      "stars": 156,
+      "stars": 158,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-15T16:54:01Z",
+      "pushedAt": "2026-12-16T16:42:00Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-11T13:13:02Z",
+      "pushedAt": "2026-12-16T19:06:52Z",
       "isArchived": false
     },
     "nais/wonderwall": {
-      "stars": 28,
+      "stars": 29,
       "language": "Go",
       "languageColor": "#00ADD8",
       "pushedAt": "2026-12-15T08:07:50Z",
@@ -92,14 +92,14 @@
       "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-15T15:58:50Z",
+      "pushedAt": "2026-12-16T17:57:32Z",
       "isArchived": false
     },
     "navikt/token-support": {
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-15T17:59:32Z",
+      "pushedAt": "2026-12-16T14:47:41Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -141,7 +141,7 @@
       "stars": 5,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-15T13:36:14Z",
+      "pushedAt": "2026-12-16T12:28:44Z",
       "isArchived": false
     },
     "nais/bqrator": {
@@ -153,67 +153,67 @@
     }
   },
   "stats": {
-    "publicRepos": 3203,
-    "commitsLast7Days": 6347,
-    "prsLast30Days": 23753,
-    "npmDownloadsLastMonth": 222291,
-    "fnrDownloadsLastMonth": 113226
+    "publicRepos": 3206,
+    "commitsLast7Days": 6426,
+    "prsLast30Days": 23199,
+    "npmDownloadsLastMonth": 228777,
+    "fnrDownloadsLastMonth": 120113
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-16T03:24:22Z",
+      "pushedAt": "2026-12-17T03:23:31Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "sp-sparkel",
-      "url": "https://github.com/navikt/sp-sparkel",
-      "pushedAt": "2026-12-16T02:28:10Z",
+      "name": "toi-rapids-and-rivers",
+      "url": "https://github.com/navikt/toi-rapids-and-rivers",
+      "pushedAt": "2026-12-17T00:50:46Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "sp-bakrommet",
-      "url": "https://github.com/navikt/sp-bakrommet",
-      "pushedAt": "2026-12-16T02:27:09Z",
+      "name": "rekrutteringsbistand-statistikk-api",
+      "url": "https://github.com/navikt/rekrutteringsbistand-statistikk-api",
+      "pushedAt": "2026-12-17T00:40:02Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "syfo-oppfolgingsplan-frontend",
-      "url": "https://github.com/navikt/syfo-oppfolgingsplan-frontend",
-      "pushedAt": "2026-12-16T01:20:04Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "rekrutteringsbistand-kandidatvarsel-api",
+      "url": "https://github.com/navikt/rekrutteringsbistand-kandidatvarsel-api",
+      "pushedAt": "2026-12-17T00:38:52Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     },
     {
-      "name": "bro-frontend",
-      "url": "https://github.com/navikt/bro-frontend",
-      "pushedAt": "2026-12-16T01:17:36Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "rekrutteringsbistand-kandidatsok-api",
+      "url": "https://github.com/navikt/rekrutteringsbistand-kandidatsok-api",
+      "pushedAt": "2026-12-17T00:37:52Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     },
     {
-      "name": "oppfolgingsplan-lps-demo",
-      "url": "https://github.com/navikt/oppfolgingsplan-lps-demo",
-      "pushedAt": "2026-12-16T01:14:47Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
+      "name": "rekrutteringsbistand-bruker-api",
+      "url": "https://github.com/navikt/rekrutteringsbistand-bruker-api",
+      "pushedAt": "2026-12-17T00:37:06Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
     }
   ],
   "languages": {
-    "totalRepos": 1765,
+    "totalRepos": 1767,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 676,
+        "count": 675,
         "color": "#a97bff"
       },
       {
         "name": "TypeScript",
-        "count": 340,
+        "count": 342,
         "color": "#3178c6"
       },
       {
@@ -228,7 +228,7 @@
       },
       {
         "name": "JavaScript",
-        "count": 66,
+        "count": 67,
         "color": "#f1e05a"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-17",
-        "count": 965
-      },
       {
         "date": "2025-12-18",
         "count": 993
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-15",
-        "count": 1133
+        "count": 1186
+      },
+      {
+        "date": "2026-12-16",
+        "count": 959
       }
     ]
   }
