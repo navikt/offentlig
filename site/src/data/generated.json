@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T03:32:30.542Z",
+  "syncedAt": "2026-12-18T03:32:57.129Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,7 +15,7 @@
       "stars": 187,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-16T19:57:13Z",
+      "pushedAt": "2026-12-17T20:26:32Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -43,7 +43,7 @@
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-16T19:06:52Z",
+      "pushedAt": "2026-12-17T16:12:35Z",
       "isArchived": false
     },
     "nais/wonderwall": {
@@ -57,7 +57,7 @@
       "stars": 25,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-14T15:49:31Z",
+      "pushedAt": "2026-12-17T15:50:36Z",
       "isArchived": false
     },
     "navikt/nav-faker": {
@@ -99,7 +99,7 @@
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-16T14:47:41Z",
+      "pushedAt": "2026-12-17T14:49:10Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -153,67 +153,67 @@
     }
   },
   "stats": {
-    "publicRepos": 3206,
-    "commitsLast7Days": 6426,
-    "prsLast30Days": 23199,
-    "npmDownloadsLastMonth": 228777,
-    "fnrDownloadsLastMonth": 120113
+    "publicRepos": 3208,
+    "commitsLast7Days": 6377,
+    "prsLast30Days": 22955,
+    "npmDownloadsLastMonth": 229370,
+    "fnrDownloadsLastMonth": 125744
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-17T03:23:31Z",
+      "pushedAt": "2026-12-18T03:24:56Z",
       "language": null,
       "languageColor": null
     },
     {
+      "name": "sp-sparkel",
+      "url": "https://github.com/navikt/sp-sparkel",
+      "pushedAt": "2026-12-18T02:29:16Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "sp-bakrommet",
+      "url": "https://github.com/navikt/sp-bakrommet",
+      "pushedAt": "2026-12-18T02:28:37Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "sp-sporhund",
+      "url": "https://github.com/navikt/sp-sporhund",
+      "pushedAt": "2026-12-18T00:57:44Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
       "name": "toi-rapids-and-rivers",
       "url": "https://github.com/navikt/toi-rapids-and-rivers",
-      "pushedAt": "2026-12-17T00:50:46Z",
+      "pushedAt": "2026-12-18T00:42:42Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "rekrutteringsbistand-statistikk-api",
       "url": "https://github.com/navikt/rekrutteringsbistand-statistikk-api",
-      "pushedAt": "2026-12-17T00:40:02Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "rekrutteringsbistand-kandidatvarsel-api",
-      "url": "https://github.com/navikt/rekrutteringsbistand-kandidatvarsel-api",
-      "pushedAt": "2026-12-17T00:38:52Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "rekrutteringsbistand-kandidatsok-api",
-      "url": "https://github.com/navikt/rekrutteringsbistand-kandidatsok-api",
-      "pushedAt": "2026-12-17T00:37:52Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "rekrutteringsbistand-bruker-api",
-      "url": "https://github.com/navikt/rekrutteringsbistand-bruker-api",
-      "pushedAt": "2026-12-17T00:37:06Z",
+      "pushedAt": "2026-12-18T00:40:38Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
   ],
   "languages": {
-    "totalRepos": 1767,
+    "totalRepos": 1765,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 675,
+        "count": 674,
         "color": "#a97bff"
       },
       {
         "name": "TypeScript",
-        "count": 342,
+        "count": 341,
         "color": "#3178c6"
       },
       {
@@ -238,12 +238,12 @@
       },
       {
         "name": "Go",
-        "count": 39,
+        "count": 38,
         "color": "#00add8"
       },
       {
         "name": "Annet",
-        "count": 359,
+        "count": 360,
         "color": null
       }
     ]
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-18",
-        "count": 993
-      },
       {
         "date": "2025-12-19",
         "count": 819
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-16",
-        "count": 959
+        "count": 998
+      },
+      {
+        "date": "2026-12-17",
+        "count": 971
       }
     ]
   }
