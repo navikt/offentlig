@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T03:32:59.627Z",
+  "syncedAt": "2026-12-20T03:32:51.494Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -43,7 +43,7 @@
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-18T14:54:15Z",
+      "pushedAt": "2026-12-19T20:13:08Z",
       "isArchived": false
     },
     "nais/wonderwall": {
@@ -92,7 +92,7 @@
       "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-16T17:57:32Z",
+      "pushedAt": "2026-12-19T06:04:30Z",
       "isArchived": false
     },
     "navikt/token-support": {
@@ -154,51 +154,51 @@
   },
   "stats": {
     "publicRepos": 3210,
-    "commitsLast7Days": 6582,
-    "prsLast30Days": 22953,
-    "npmDownloadsLastMonth": 233541,
-    "fnrDownloadsLastMonth": 129062
+    "commitsLast7Days": 6494,
+    "prsLast30Days": 22107,
+    "npmDownloadsLastMonth": 235773,
+    "fnrDownloadsLastMonth": 131256
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-19T03:24:10Z",
+      "pushedAt": "2026-12-20T03:25:55Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "kabal-innstillinger",
-      "url": "https://github.com/navikt/kabal-innstillinger",
-      "pushedAt": "2026-12-19T00:25:58Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "klage-lookup",
-      "url": "https://github.com/navikt/klage-lookup",
-      "pushedAt": "2026-12-19T00:21:12Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "kabal-text-templates",
-      "url": "https://github.com/navikt/kabal-text-templates",
-      "pushedAt": "2026-12-19T00:19:12Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "klage-notifications-api",
-      "url": "https://github.com/navikt/klage-notifications-api",
-      "pushedAt": "2026-12-19T00:14:18Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
       "name": "dp-behov-soknad-pdf",
       "url": "https://github.com/navikt/dp-behov-soknad-pdf",
-      "pushedAt": "2026-12-19T00:12:48Z",
+      "pushedAt": "2026-12-20T00:13:43Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "dp-saksbehandling-frontend",
+      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
+      "pushedAt": "2026-12-20T00:10:29Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "navansatt",
+      "url": "https://github.com/navikt/navansatt",
+      "pushedAt": "2026-12-20T00:09:44Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "cv",
+      "url": "https://github.com/navikt/cv",
+      "pushedAt": "2026-12-19T21:13:46Z",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "amt-stottetjenester",
+      "url": "https://github.com/navikt/amt-stottetjenester",
+      "pushedAt": "2026-12-19T18:13:17Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-20",
-        "count": 15
-      },
       {
         "date": "2025-12-21",
         "count": 21
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-18",
-        "count": 1178
+        "count": 1180
+      },
+      {
+        "date": "2026-12-19",
+        "count": 56
       }
     ]
   }
