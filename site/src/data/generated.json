@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T03:32:51.494Z",
+  "syncedAt": "2026-12-21T03:34:06.494Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -154,51 +154,51 @@
   },
   "stats": {
     "publicRepos": 3210,
-    "commitsLast7Days": 6494,
-    "prsLast30Days": 22107,
-    "npmDownloadsLastMonth": 235773,
-    "fnrDownloadsLastMonth": 131256
+    "commitsLast7Days": 6205,
+    "prsLast30Days": 21695,
+    "npmDownloadsLastMonth": 234360,
+    "fnrDownloadsLastMonth": 131097
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-20T03:25:55Z",
+      "pushedAt": "2026-12-21T03:27:35Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "dp-behov-soknad-pdf",
-      "url": "https://github.com/navikt/dp-behov-soknad-pdf",
-      "pushedAt": "2026-12-20T00:13:43Z",
+      "name": "sp-sparkel",
+      "url": "https://github.com/navikt/sp-sparkel",
+      "pushedAt": "2026-12-21T02:30:33Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "dp-saksbehandling-frontend",
-      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
-      "pushedAt": "2026-12-20T00:10:29Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
-    },
-    {
-      "name": "navansatt",
-      "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-20T00:09:44Z",
+      "name": "sp-bakrommet",
+      "url": "https://github.com/navikt/sp-bakrommet",
+      "pushedAt": "2026-12-21T02:29:11Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "cv",
-      "url": "https://github.com/navikt/cv",
-      "pushedAt": "2026-12-19T21:13:46Z",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a"
+      "name": "common-java-modules",
+      "url": "https://github.com/navikt/common-java-modules",
+      "pushedAt": "2026-12-21T02:13:40Z",
+      "language": "Java",
+      "languageColor": "#b07219"
     },
     {
-      "name": "amt-stottetjenester",
-      "url": "https://github.com/navikt/amt-stottetjenester",
-      "pushedAt": "2026-12-19T18:13:17Z",
+      "name": "sp-sporhund",
+      "url": "https://github.com/navikt/sp-sporhund",
+      "pushedAt": "2026-12-21T00:58:38Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "toi-rapids-and-rivers",
+      "url": "https://github.com/navikt/toi-rapids-and-rivers",
+      "pushedAt": "2026-12-21T00:57:56Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-21",
-        "count": 21
-      },
       {
         "date": "2025-12-22",
         "count": 491
@@ -1706,6 +1702,10 @@
       {
         "date": "2026-12-19",
         "count": 56
+      },
+      {
+        "date": "2026-12-20",
+        "count": 63
       }
     ]
   }
