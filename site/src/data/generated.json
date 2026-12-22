@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T03:34:06.494Z",
+  "syncedAt": "2026-12-22T03:32:50.926Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -8,35 +8,35 @@
       "stars": 450,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-14T09:42:11Z",
+      "pushedAt": "2026-12-21T08:52:39Z",
       "isArchived": false
     },
     "navikt/aksel": {
       "stars": 188,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-18T12:57:11Z",
+      "pushedAt": "2026-12-22T02:02:15Z",
       "isArchived": false
     },
     "nais/naiserator": {
       "stars": 51,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-15T09:16:31Z",
+      "pushedAt": "2026-12-21T03:42:24Z",
       "isArchived": false
     },
     "navikt/helse-spleis": {
       "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-18T12:55:35Z",
+      "pushedAt": "2026-12-21T06:35:31Z",
       "isArchived": false
     },
     "navikt/cplt": {
       "stars": 158,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-16T16:42:00Z",
+      "pushedAt": "2026-12-21T06:21:32Z",
       "isArchived": false
     },
     "navikt/pdfgenrs": {
@@ -50,14 +50,14 @@
       "stars": 29,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-15T08:07:50Z",
+      "pushedAt": "2026-12-21T08:02:26Z",
       "isArchived": false
     },
     "navikt/rapids-and-rivers": {
       "stars": 25,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-17T15:50:36Z",
+      "pushedAt": "2026-12-21T15:50:33Z",
       "isArchived": false
     },
     "navikt/nav-faker": {
@@ -71,14 +71,14 @@
       "stars": 11,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-14T13:10:40Z",
+      "pushedAt": "2026-12-21T08:05:17Z",
       "isArchived": false
     },
     "nais/device": {
       "stars": 19,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-14T06:34:01Z",
+      "pushedAt": "2026-12-21T06:25:20Z",
       "isArchived": false
     },
     "navikt/spraksjekk": {
@@ -92,14 +92,14 @@
       "stars": 64,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-19T06:04:30Z",
+      "pushedAt": "2026-12-21T13:38:25Z",
       "isArchived": false
     },
     "navikt/token-support": {
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-18T08:57:57Z",
+      "pushedAt": "2026-12-21T14:48:16Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -127,14 +127,14 @@
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-18T23:51:42Z",
+      "pushedAt": "2026-12-21T06:04:26Z",
       "isArchived": false
     },
     "nais/unleasherator": {
       "stars": 13,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-14T08:13:28Z",
+      "pushedAt": "2026-12-21T08:13:59Z",
       "isArchived": false
     },
     "nais/kafkarator": {
@@ -148,77 +148,77 @@
       "stars": 1,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-07T17:42:34Z",
+      "pushedAt": "2026-12-21T17:42:58Z",
       "isArchived": false
     }
   },
   "stats": {
     "publicRepos": 3210,
-    "commitsLast7Days": 6205,
-    "prsLast30Days": 21695,
-    "npmDownloadsLastMonth": 234360,
-    "fnrDownloadsLastMonth": 131097
+    "commitsLast7Days": 5881,
+    "prsLast30Days": 22857,
+    "npmDownloadsLastMonth": 230930,
+    "fnrDownloadsLastMonth": 130350
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-21T03:27:35Z",
+      "pushedAt": "2026-12-22T03:25:00Z",
       "language": null,
       "languageColor": null
     },
     {
       "name": "sp-sparkel",
       "url": "https://github.com/navikt/sp-sparkel",
-      "pushedAt": "2026-12-21T02:30:33Z",
+      "pushedAt": "2026-12-22T02:29:05Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "sp-bakrommet",
       "url": "https://github.com/navikt/sp-bakrommet",
-      "pushedAt": "2026-12-21T02:29:11Z",
+      "pushedAt": "2026-12-22T02:28:33Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "common-java-modules",
-      "url": "https://github.com/navikt/common-java-modules",
-      "pushedAt": "2026-12-21T02:13:40Z",
-      "language": "Java",
-      "languageColor": "#b07219"
+      "name": "nada-markedsplassen",
+      "url": "https://github.com/navikt/nada-markedsplassen",
+      "pushedAt": "2026-12-22T01:56:22Z",
+      "language": "Go",
+      "languageColor": "#00add8"
     },
     {
       "name": "sp-sporhund",
       "url": "https://github.com/navikt/sp-sporhund",
-      "pushedAt": "2026-12-21T00:58:38Z",
+      "pushedAt": "2026-12-22T00:57:23Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "toi-rapids-and-rivers",
       "url": "https://github.com/navikt/toi-rapids-and-rivers",
-      "pushedAt": "2026-12-21T00:57:56Z",
+      "pushedAt": "2026-12-22T00:41:11Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
   ],
   "languages": {
-    "totalRepos": 1767,
+    "totalRepos": 1763,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 676,
+        "count": 675,
         "color": "#a97bff"
       },
       {
         "name": "TypeScript",
-        "count": 341,
+        "count": 339,
         "color": "#3178c6"
       },
       {
         "name": "Java",
-        "count": 150,
+        "count": 151,
         "color": "#b07219"
       },
       {
@@ -243,7 +243,7 @@
       },
       {
         "name": "Annet",
-        "count": 360,
+        "count": 358,
         "color": null
       }
     ]
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-22",
-        "count": 491
-      },
       {
         "date": "2025-12-23",
         "count": 221
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-20",
-        "count": 63
+        "count": 68
+      },
+      {
+        "date": "2026-12-21",
+        "count": 1337
       }
     ]
   }
