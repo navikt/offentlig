@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-12-22T03:32:50.926Z",
+  "syncedAt": "2026-12-23T03:33:12.810Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
   "repos": {
     "navikt/mock-oauth2-server": {
-      "stars": 450,
+      "stars": 451,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-21T08:52:39Z",
+      "pushedAt": "2026-12-22T15:03:02Z",
       "isArchived": false
     },
     "navikt/aksel": {
       "stars": 188,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-22T02:02:15Z",
+      "pushedAt": "2026-12-22T16:09:14Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -29,11 +29,11 @@
       "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-21T06:35:31Z",
+      "pushedAt": "2026-12-22T08:47:41Z",
       "isArchived": false
     },
     "navikt/cplt": {
-      "stars": 158,
+      "stars": 159,
       "language": "Rust",
       "languageColor": "#dea584",
       "pushedAt": "2026-12-21T06:21:32Z",
@@ -89,17 +89,17 @@
       "isArchived": false
     },
     "navikt/copilot": {
-      "stars": 64,
+      "stars": 65,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-21T13:38:25Z",
+      "pushedAt": "2026-12-22T08:37:14Z",
       "isArchived": false
     },
     "navikt/token-support": {
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-21T14:48:16Z",
+      "pushedAt": "2026-12-22T14:47:31Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3210,
-    "commitsLast7Days": 5881,
-    "prsLast30Days": 22857,
-    "npmDownloadsLastMonth": 230930,
-    "fnrDownloadsLastMonth": 130350
+    "commitsLast7Days": 5704,
+    "prsLast30Days": 23245,
+    "npmDownloadsLastMonth": 235194,
+    "fnrDownloadsLastMonth": 134694
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-22T03:25:00Z",
+      "pushedAt": "2026-12-23T03:25:41Z",
       "language": null,
       "languageColor": null
     },
     {
       "name": "sp-sparkel",
       "url": "https://github.com/navikt/sp-sparkel",
-      "pushedAt": "2026-12-22T02:29:05Z",
+      "pushedAt": "2026-12-23T02:29:29Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
-    },
-    {
-      "name": "sp-bakrommet",
-      "url": "https://github.com/navikt/sp-bakrommet",
-      "pushedAt": "2026-12-22T02:28:33Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "nada-markedsplassen",
-      "url": "https://github.com/navikt/nada-markedsplassen",
-      "pushedAt": "2026-12-22T01:56:22Z",
-      "language": "Go",
-      "languageColor": "#00add8"
     },
     {
       "name": "sp-sporhund",
       "url": "https://github.com/navikt/sp-sporhund",
-      "pushedAt": "2026-12-22T00:57:23Z",
+      "pushedAt": "2026-12-23T00:57:28Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "toi-rapids-and-rivers",
-      "url": "https://github.com/navikt/toi-rapids-and-rivers",
-      "pushedAt": "2026-12-22T00:41:11Z",
+      "name": "rekrutteringstreff-backend",
+      "url": "https://github.com/navikt/rekrutteringstreff-backend",
+      "pushedAt": "2026-12-23T00:49:30Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
+    },
+    {
+      "name": "meldekortservice",
+      "url": "https://github.com/navikt/meldekortservice",
+      "pushedAt": "2026-12-23T00:48:00Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "meldekort-frontend",
+      "url": "https://github.com/navikt/meldekort-frontend",
+      "pushedAt": "2026-12-23T00:47:20Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     }
   ],
   "languages": {
@@ -208,7 +208,7 @@
     "entries": [
       {
         "name": "Kotlin",
-        "count": 675,
+        "count": 676,
         "color": "#a97bff"
       },
       {
@@ -223,7 +223,7 @@
       },
       {
         "name": "Python",
-        "count": 86,
+        "count": 85,
         "color": "#3572a5"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-23",
-        "count": 221
-      },
       {
         "date": "2025-12-24",
         "count": 34
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-21",
-        "count": 1337
+        "count": 1373
+      },
+      {
+        "date": "2026-12-22",
+        "count": 961
       }
     ]
   }
