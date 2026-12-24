@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-23T03:33:12.810Z",
+  "syncedAt": "2026-12-24T03:32:46.476Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
   "repos": {
     "navikt/mock-oauth2-server": {
-      "stars": 451,
+      "stars": 452,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "pushedAt": "2026-12-22T15:03:02Z",
@@ -15,7 +15,7 @@
       "stars": 188,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-22T16:09:14Z",
+      "pushedAt": "2026-12-23T06:36:15Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -29,7 +29,7 @@
       "stars": 7,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-22T08:47:41Z",
+      "pushedAt": "2026-12-23T15:34:53Z",
       "isArchived": false
     },
     "navikt/cplt": {
@@ -99,7 +99,7 @@
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-22T14:47:31Z",
+      "pushedAt": "2026-12-23T16:13:21Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -127,7 +127,7 @@
       "stars": 3,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-21T06:04:26Z",
+      "pushedAt": "2026-12-23T14:59:52Z",
       "isArchived": false
     },
     "nais/unleasherator": {
@@ -153,67 +153,67 @@
     }
   },
   "stats": {
-    "publicRepos": 3210,
-    "commitsLast7Days": 5704,
-    "prsLast30Days": 23245,
-    "npmDownloadsLastMonth": 235194,
-    "fnrDownloadsLastMonth": 134694
+    "publicRepos": 3212,
+    "commitsLast7Days": 5193,
+    "prsLast30Days": 22105,
+    "npmDownloadsLastMonth": 245889,
+    "fnrDownloadsLastMonth": 138858
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-23T03:25:41Z",
+      "pushedAt": "2026-12-24T03:25:47Z",
       "language": null,
       "languageColor": null
     },
     {
       "name": "sp-sparkel",
       "url": "https://github.com/navikt/sp-sparkel",
-      "pushedAt": "2026-12-23T02:29:29Z",
+      "pushedAt": "2026-12-24T02:26:39Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
       "name": "sp-sporhund",
       "url": "https://github.com/navikt/sp-sporhund",
-      "pushedAt": "2026-12-23T00:57:28Z",
+      "pushedAt": "2026-12-24T00:56:33Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "rekrutteringstreff-backend",
-      "url": "https://github.com/navikt/rekrutteringstreff-backend",
-      "pushedAt": "2026-12-23T00:49:30Z",
+      "name": "toi-rapids-and-rivers",
+      "url": "https://github.com/navikt/toi-rapids-and-rivers",
+      "pushedAt": "2026-12-24T00:43:15Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "meldekortservice",
-      "url": "https://github.com/navikt/meldekortservice",
-      "pushedAt": "2026-12-23T00:48:00Z",
+      "name": "sp-spenn",
+      "url": "https://github.com/navikt/sp-spenn",
+      "pushedAt": "2026-12-24T00:26:18Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "meldekort-frontend",
-      "url": "https://github.com/navikt/meldekort-frontend",
-      "pushedAt": "2026-12-23T00:47:20Z",
+      "name": "dp-saksbehandling-frontend",
+      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
+      "pushedAt": "2026-12-24T00:10:25Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     }
   ],
   "languages": {
-    "totalRepos": 1763,
+    "totalRepos": 1764,
     "entries": [
       {
         "name": "Kotlin",
-        "count": 676,
+        "count": 677,
         "color": "#a97bff"
       },
       {
         "name": "TypeScript",
-        "count": 339,
+        "count": 338,
         "color": "#3178c6"
       },
       {
@@ -233,7 +233,7 @@
       },
       {
         "name": "Shell",
-        "count": 49,
+        "count": 50,
         "color": "#89e051"
       },
       {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-24",
-        "count": 34
-      },
       {
         "date": "2025-12-25",
         "count": 24
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-22",
-        "count": 961
+        "count": 972
+      },
+      {
+        "date": "2026-12-23",
+        "count": 497
       }
     ]
   }
