@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T03:32:46.476Z",
+  "syncedAt": "2026-12-25T03:33:08.419Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -43,7 +43,7 @@
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-19T20:13:08Z",
+      "pushedAt": "2026-12-24T09:18:46Z",
       "isArchived": false
     },
     "nais/wonderwall": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3212,
-    "commitsLast7Days": 5193,
-    "prsLast30Days": 22105,
-    "npmDownloadsLastMonth": 245889,
-    "fnrDownloadsLastMonth": 138858
+    "commitsLast7Days": 4445,
+    "prsLast30Days": 21510,
+    "npmDownloadsLastMonth": 243167,
+    "fnrDownloadsLastMonth": 137629
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-24T03:25:47Z",
+      "pushedAt": "2026-12-25T03:25:47Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "sp-sparkel",
-      "url": "https://github.com/navikt/sp-sparkel",
-      "pushedAt": "2026-12-24T02:26:39Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "sykepengesoknad-frontend",
+      "url": "https://github.com/navikt/sykepengesoknad-frontend",
+      "pushedAt": "2026-12-25T03:02:17Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "name": "spinnsyn-frontend",
+      "url": "https://github.com/navikt/spinnsyn-frontend",
+      "pushedAt": "2026-12-25T03:02:00Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     },
     {
       "name": "sp-sporhund",
       "url": "https://github.com/navikt/sp-sporhund",
-      "pushedAt": "2026-12-24T00:56:33Z",
+      "pushedAt": "2026-12-25T00:56:54Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "toi-rapids-and-rivers",
-      "url": "https://github.com/navikt/toi-rapids-and-rivers",
-      "pushedAt": "2026-12-24T00:43:15Z",
+      "name": "rekrutteringsbistand-statistikk-api",
+      "url": "https://github.com/navikt/rekrutteringsbistand-statistikk-api",
+      "pushedAt": "2026-12-25T00:40:46Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "sp-spenn",
-      "url": "https://github.com/navikt/sp-spenn",
-      "pushedAt": "2026-12-24T00:26:18Z",
+      "name": "rekrutteringsbistand-kandidatsok-api",
+      "url": "https://github.com/navikt/rekrutteringsbistand-kandidatsok-api",
+      "pushedAt": "2026-12-25T00:37:25Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
-    },
-    {
-      "name": "dp-saksbehandling-frontend",
-      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
-      "pushedAt": "2026-12-24T00:10:25Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
     }
   ],
   "languages": {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-25",
-        "count": 24
-      },
       {
         "date": "2025-12-26",
         "count": 20
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-23",
-        "count": 497
+        "count": 500
+      },
+      {
+        "date": "2026-12-24",
+        "count": 269
       }
     ]
   }
