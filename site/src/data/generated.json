@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T03:33:08.419Z",
+  "syncedAt": "2026-12-26T03:32:57.949Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -43,14 +43,14 @@
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-24T09:18:46Z",
+      "pushedAt": "2026-12-25T13:50:11Z",
       "isArchived": false
     },
     "nais/wonderwall": {
       "stars": 29,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-21T08:02:26Z",
+      "pushedAt": "2026-12-25T10:31:25Z",
       "isArchived": false
     },
     "navikt/rapids-and-rivers": {
@@ -99,7 +99,7 @@
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-23T16:13:21Z",
+      "pushedAt": "2026-12-25T14:46:55Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -141,7 +141,7 @@
       "stars": 5,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-18T20:07:05Z",
+      "pushedAt": "2026-12-25T20:08:44Z",
       "isArchived": false
     },
     "nais/bqrator": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3212,
-    "commitsLast7Days": 4445,
-    "prsLast30Days": 21510,
-    "npmDownloadsLastMonth": 243167,
-    "fnrDownloadsLastMonth": 137629
+    "commitsLast7Days": 3406,
+    "prsLast30Days": 20781,
+    "npmDownloadsLastMonth": 243163,
+    "fnrDownloadsLastMonth": 134297
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-25T03:25:47Z",
+      "pushedAt": "2026-12-26T03:24:33Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "sykepengesoknad-frontend",
-      "url": "https://github.com/navikt/sykepengesoknad-frontend",
-      "pushedAt": "2026-12-25T03:02:17Z",
+      "name": "finn-stilling-inngang",
+      "url": "https://github.com/navikt/finn-stilling-inngang",
+      "pushedAt": "2026-12-25T22:44:26Z",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "kiss",
+      "url": "https://github.com/navikt/kiss",
+      "pushedAt": "2026-12-25T22:10:15Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     },
     {
-      "name": "spinnsyn-frontend",
-      "url": "https://github.com/navikt/spinnsyn-frontend",
-      "pushedAt": "2026-12-25T03:02:00Z",
+      "name": "common-java-modules",
+      "url": "https://github.com/navikt/common-java-modules",
+      "pushedAt": "2026-12-25T22:05:17Z",
+      "language": "Java",
+      "languageColor": "#b07219"
+    },
+    {
+      "name": "kafka-manager",
+      "url": "https://github.com/navikt/kafka-manager",
+      "pushedAt": "2026-12-25T21:56:47Z",
+      "language": "Kotlin",
+      "languageColor": "#a97bff"
+    },
+    {
+      "name": "amt-tiltaksansvarlig-flate",
+      "url": "https://github.com/navikt/amt-tiltaksansvarlig-flate",
+      "pushedAt": "2026-12-25T21:56:23Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
-    },
-    {
-      "name": "sp-sporhund",
-      "url": "https://github.com/navikt/sp-sporhund",
-      "pushedAt": "2026-12-25T00:56:54Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "rekrutteringsbistand-statistikk-api",
-      "url": "https://github.com/navikt/rekrutteringsbistand-statistikk-api",
-      "pushedAt": "2026-12-25T00:40:46Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "rekrutteringsbistand-kandidatsok-api",
-      "url": "https://github.com/navikt/rekrutteringsbistand-kandidatsok-api",
-      "pushedAt": "2026-12-25T00:37:25Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
     }
   ],
   "languages": {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-26",
-        "count": 20
-      },
       {
         "date": "2025-12-27",
         "count": 17
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-24",
-        "count": 269
+        "count": 275
+      },
+      {
+        "date": "2026-12-25",
+        "count": 149
       }
     ]
   }
