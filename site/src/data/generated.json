@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T03:32:57.949Z",
+  "syncedAt": "2026-12-27T03:33:00.777Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -43,7 +43,7 @@
       "stars": 1,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-25T13:50:11Z",
+      "pushedAt": "2026-12-26T21:10:52Z",
       "isArchived": false
     },
     "nais/wonderwall": {
@@ -154,51 +154,51 @@
   },
   "stats": {
     "publicRepos": 3212,
-    "commitsLast7Days": 3406,
-    "prsLast30Days": 20781,
-    "npmDownloadsLastMonth": 243163,
-    "fnrDownloadsLastMonth": 134297
+    "commitsLast7Days": 3409,
+    "prsLast30Days": 19832,
+    "npmDownloadsLastMonth": 247773,
+    "fnrDownloadsLastMonth": 131329
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-26T03:24:33Z",
+      "pushedAt": "2026-12-27T03:27:43Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "finn-stilling-inngang",
-      "url": "https://github.com/navikt/finn-stilling-inngang",
-      "pushedAt": "2026-12-25T22:44:26Z",
+      "name": "sp-sas-meta",
+      "url": "https://github.com/navikt/sp-sas-meta",
+      "pushedAt": "2026-12-26T23:25:40Z",
       "language": "JavaScript",
       "languageColor": "#f1e05a"
     },
     {
-      "name": "kiss",
-      "url": "https://github.com/navikt/kiss",
-      "pushedAt": "2026-12-25T22:10:15Z",
+      "name": "datafolk-meta",
+      "url": "https://github.com/navikt/datafolk-meta",
+      "pushedAt": "2026-12-26T22:27:17Z",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "name": "nda",
+      "url": "https://github.com/navikt/nda",
+      "pushedAt": "2026-12-26T21:25:53Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     },
     {
-      "name": "common-java-modules",
-      "url": "https://github.com/navikt/common-java-modules",
-      "pushedAt": "2026-12-25T22:05:17Z",
-      "language": "Java",
-      "languageColor": "#b07219"
+      "name": "pdfgenrs",
+      "url": "https://github.com/navikt/pdfgenrs",
+      "pushedAt": "2026-12-26T21:10:52Z",
+      "language": "Rust",
+      "languageColor": "#dea584"
     },
     {
-      "name": "kafka-manager",
-      "url": "https://github.com/navikt/kafka-manager",
-      "pushedAt": "2026-12-25T21:56:47Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
-    },
-    {
-      "name": "amt-tiltaksansvarlig-flate",
-      "url": "https://github.com/navikt/amt-tiltaksansvarlig-flate",
-      "pushedAt": "2026-12-25T21:56:23Z",
+      "name": "kiss",
+      "url": "https://github.com/navikt/kiss",
+      "pushedAt": "2026-12-26T18:51:36Z",
       "language": "TypeScript",
       "languageColor": "#3178c6"
     }
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2025-12-27",
-        "count": 17
-      },
       {
         "date": "2025-12-28",
         "count": 9
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-25",
-        "count": 149
+        "count": 156
+      },
+      {
+        "date": "2026-12-26",
+        "count": 55
       }
     ]
   }
