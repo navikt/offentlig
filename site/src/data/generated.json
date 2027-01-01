@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T03:33:18.610Z",
+  "syncedAt": "2027-01-01T03:35:01.328Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -15,7 +15,7 @@
       "stars": 188,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-30T18:06:48Z",
+      "pushedAt": "2026-12-31T17:32:24Z",
       "isArchived": false
     },
     "nais/naiserator": {
@@ -99,7 +99,7 @@
       "stars": 19,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "pushedAt": "2026-12-28T21:04:40Z",
+      "pushedAt": "2026-12-31T14:47:32Z",
       "isArchived": false
     },
     "navikt/fnrvalidator": {
@@ -154,51 +154,51 @@
   },
   "stats": {
     "publicRepos": 3213,
-    "commitsLast7Days": 2337,
-    "prsLast30Days": 19254,
-    "npmDownloadsLastMonth": 243338,
-    "fnrDownloadsLastMonth": 127396
+    "commitsLast7Days": 2239,
+    "prsLast30Days": 18486,
+    "npmDownloadsLastMonth": 236965,
+    "fnrDownloadsLastMonth": 124978
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2026-12-31T03:27:21Z",
+      "pushedAt": "2027-01-01T03:29:30Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "dp-regel-api",
-      "url": "https://github.com/navikt/dp-regel-api",
-      "pushedAt": "2026-12-31T01:16:28Z",
+      "name": "eux-architecture",
+      "url": "https://github.com/navikt/eux-architecture",
+      "pushedAt": "2027-01-01T02:13:09Z",
+      "language": "HTML",
+      "languageColor": "#e34c26"
+    },
+    {
+      "name": "eux-pdf",
+      "url": "https://github.com/navikt/eux-pdf",
+      "pushedAt": "2027-01-01T02:06:14Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "navansatt",
-      "url": "https://github.com/navikt/navansatt",
-      "pushedAt": "2026-12-31T00:09:56Z",
+      "name": "kafka-manager",
+      "url": "https://github.com/navikt/kafka-manager",
+      "pushedAt": "2027-01-01T02:02:47Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "nda",
-      "url": "https://github.com/navikt/nda",
-      "pushedAt": "2026-12-30T21:05:14Z",
-      "language": "TypeScript",
-      "languageColor": "#3178c6"
-    },
-    {
-      "name": "entra-proxy",
-      "url": "https://github.com/navikt/entra-proxy",
-      "pushedAt": "2026-12-30T19:50:45Z",
+      "name": "eux-saksbehandler",
+      "url": "https://github.com/navikt/eux-saksbehandler",
+      "pushedAt": "2027-01-01T01:41:41Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "sp-sparkiv-subsumsjon",
-      "url": "https://github.com/navikt/sp-sparkiv-subsumsjon",
-      "pushedAt": "2026-12-30T18:55:59Z",
+      "name": "eux-journal",
+      "url": "https://github.com/navikt/eux-journal",
+      "pushedAt": "2027-01-01T01:21:26Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     }
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2026-01-01",
-        "count": 38
-      },
       {
         "date": "2026-01-02",
         "count": 320
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-30",
-        "count": 369
+        "count": 375
+      },
+      {
+        "date": "2026-12-31",
+        "count": 159
       }
     ]
   }
