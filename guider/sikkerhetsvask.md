@@ -177,4 +177,4 @@ Søke etter sensitiv informasjon
 Blant verktøy for å søke, finnes
 [git-secrets](https://github.com/awslabs/git-secrets),
 [Repo-supervisor](https://github.com/auth0/repo-supervisor) og
-[Truffle Hog](https://github.com/dxa4481/truffleHog).
+[Truffle Hog](https://github.com/trufflesecurity/trufflehog).
