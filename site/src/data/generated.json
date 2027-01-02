@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-01T03:35:01.328Z",
+  "syncedAt": "2027-01-02T03:32:57.664Z",
   "org": "navikt",
   "npmPackage": "@navikt/aksel-icons",
   "fnrPackage": "@navikt/fnrvalidator",
@@ -43,7 +43,7 @@
       "stars": 2,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-27T17:58:17Z",
+      "pushedAt": "2027-01-01T19:47:48Z",
       "isArchived": false
     },
     "nais/wonderwall": {
@@ -141,7 +141,7 @@
       "stars": 5,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-12-25T20:08:44Z",
+      "pushedAt": "2027-01-01T20:11:51Z",
       "isArchived": false
     },
     "nais/bqrator": {
@@ -154,53 +154,53 @@
   },
   "stats": {
     "publicRepos": 3213,
-    "commitsLast7Days": 2239,
-    "prsLast30Days": 18486,
-    "npmDownloadsLastMonth": 236965,
-    "fnrDownloadsLastMonth": 124978
+    "commitsLast7Days": 2299,
+    "prsLast30Days": 17808,
+    "npmDownloadsLastMonth": 231460,
+    "fnrDownloadsLastMonth": 119123
   },
   "recentlyUpdated": [
     {
       "name": "apt",
       "url": "https://github.com/navikt/apt",
-      "pushedAt": "2027-01-01T03:29:30Z",
+      "pushedAt": "2027-01-02T03:25:46Z",
       "language": null,
       "languageColor": null
     },
     {
-      "name": "eux-architecture",
-      "url": "https://github.com/navikt/eux-architecture",
-      "pushedAt": "2027-01-01T02:13:09Z",
-      "language": "HTML",
-      "languageColor": "#e34c26"
+      "name": "dp-saksbehandling-frontend",
+      "url": "https://github.com/navikt/dp-saksbehandling-frontend",
+      "pushedAt": "2027-01-02T00:09:46Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     },
     {
-      "name": "eux-pdf",
-      "url": "https://github.com/navikt/eux-pdf",
-      "pushedAt": "2027-01-01T02:06:14Z",
+      "name": "navansatt",
+      "url": "https://github.com/navikt/navansatt",
+      "pushedAt": "2027-01-02T00:09:25Z",
       "language": "Kotlin",
       "languageColor": "#a97bff"
     },
     {
-      "name": "kafka-manager",
-      "url": "https://github.com/navikt/kafka-manager",
-      "pushedAt": "2027-01-01T02:02:47Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "pdfgenrs",
+      "url": "https://github.com/navikt/pdfgenrs",
+      "pushedAt": "2027-01-01T19:47:48Z",
+      "language": "Rust",
+      "languageColor": "#dea584"
     },
     {
-      "name": "eux-saksbehandler",
-      "url": "https://github.com/navikt/eux-saksbehandler",
-      "pushedAt": "2027-01-01T01:41:41Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "nada-markedsplassen",
+      "url": "https://github.com/navikt/nada-markedsplassen",
+      "pushedAt": "2027-01-01T17:46:06Z",
+      "language": "Go",
+      "languageColor": "#00add8"
     },
     {
-      "name": "eux-journal",
-      "url": "https://github.com/navikt/eux-journal",
-      "pushedAt": "2027-01-01T01:21:26Z",
-      "language": "Kotlin",
-      "languageColor": "#a97bff"
+      "name": "dp-arena-innsyn-klient",
+      "url": "https://github.com/navikt/dp-arena-innsyn-klient",
+      "pushedAt": "2027-01-01T17:23:27Z",
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
     }
   ],
   "languages": {
@@ -251,10 +251,6 @@
   "heatmap": {
     "source": "search-org-daily",
     "days": [
-      {
-        "date": "2026-01-02",
-        "count": 320
-      },
       {
         "date": "2026-01-03",
         "count": 14
@@ -1705,7 +1701,11 @@
       },
       {
         "date": "2026-12-31",
-        "count": 159
+        "count": 165
+      },
+      {
+        "date": "2027-01-01",
+        "count": 217
       }
     ]
   }
